@@ -1,0 +1,41 @@
+.nav-bg{
+    background-color: #e8ebee;
+}
+
+.nav-image{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+.flow-img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.fan-icon{
+    height: 20px;
+    width: 20xp;
+}
+.arrow-icon{
+    height: 20px;
+}
+.card-images{
+    height: 300px;
+    width: 100%;
+}
+
+ .footer{
+    height: 200px;
+    width: 100%;
+    background-color: #e8ebee;
+    margin-top: 40px;
+    /* margin-left: 132px;
+    margin-right: 132px; */
+} 
+.shortByView{
+    margin-top: 6px;
+}
+.shortByView2{
+    margin-top: 6px;
+    margin-left: 843px;
+}
